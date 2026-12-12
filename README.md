@@ -14,7 +14,7 @@
 
 ## About Me
 
-I build backend systems and AI powered applications with a focus on performance, reliability, and clean architecture. I enjoy designing scalable services, developer tools, and data driven solutions while solving challenging engineering problems.
+I build backend systems and AI-powered applications, solve problems, and occasionally fight with code that was working five minutes ago.
 
 ---
 
